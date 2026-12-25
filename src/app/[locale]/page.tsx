@@ -33,7 +33,8 @@ export default async function HomePage({
           "/products/free-breathwork-balance",
         ]
       : [
-          "https://forms.gle/C55up3KYwU7vchEf9",
+          "https://forms.gle/1Jvk8AcLvVY5joji7",
+          "https://forms.gle/HnsTsMfdRtJw9vXu8",
           "/products/free-somatic-inner-support",
           "/products/free-breathwork-balance",
         ]

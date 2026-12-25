@@ -66,8 +66,14 @@
       "title": "Upcoming practices",
       "items": [
         {
-          "date": "October 3",
-          "title": "Somatic Lab - Grounding and Support",
+          "date": "January 3",
+          "title": "Breathwork Session - Transition",
+          "format": "Studio in Lisbon · 1 hour",
+          "newTab": true
+        },
+        {
+          "date": "January 23",
+          "title": "Somatic Lab - Boundaries and Pleasure",
           "format": "Studio in Lisbon · 2 hours",
           "newTab": true
         },
